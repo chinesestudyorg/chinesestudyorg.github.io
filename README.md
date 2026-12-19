@@ -52,6 +52,6 @@ Before publishing an edit, check the seven public pages at mobile and desktop wi
 
 Scope checked against current public catalogs: eleven book directories; Mencius260 and Zhuangzi33 reading entrances in each of Chinese and English; Tang poems306; Song Ci83 Chinese/78 English reading pages. These counts describe site entry coverage, not critical-edition completeness. Song Ci is still growing and language coverage differs. The two Chinese cultural articles are labeled as Chinese on the English home. Existing five guide exercises remain; obsolete Mencius/Zhuangzi scope paragraphs are updated, and the Tang-poetry guide links to the Song Ci directories. This refresh was approved for publication on 10 November 2026.
 
-## Library scope refresh
+## Paired reading
 
-The English and Chinese reading shelves list 13 books, including the Classic of Poetry and the Hundred Family Surnames. Directory counts: Classic of Poetry305, Tang poems306, Song ci310, Mencius260, Zhuangzi33 per language. Counts describe published page entrances, not independently verified completeness of every text or translation. The original five reading exercises and their URLs remain.
+Both homepages compare the Zuo and Guliang selections in Guwen Guanzhi. The five standalone guides remain available.
